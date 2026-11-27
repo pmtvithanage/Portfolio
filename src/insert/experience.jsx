@@ -1,13 +1,14 @@
 export const EXPERIENCE = [
   {
-    role: '[[Your Role Title, e.g. Software Engineering Intern]]',
+    role: 'Software Engineering Intern',
     company: 'Codeplus Technologies',
-    duration: '[[Start – End dates]]',
+    duration: 'May 2026 – Dec 2026',
     bullets: [
-      'Contributed to [[project/feature]] using [[tech]].',
-      'Collaborated with a team of [[X]] to deliver [[outcome]].',
-      'Gained experience in [[relevant skill/tool]].',
-      '[[Add another achievement or responsibility here.]]',
+      'Led the development of Pick & Go, a car rental platform built with the PERN stack (PostgreSQL, Express.js, React.js, Node.js), including Google Maps integration and payment gateway integration.',
+      'Acted as team leader, coordinating tasks and guiding teammates to deliver the project.',
+      'Contributed to manual testing across multiple projects, verifying features and reporting defects.',
+      'Contributed to government projects as part of a professional delivery team.',
+      'Gained hands-on experience with PostgreSQL, MySQL, Postman, React.js, Node.js and Express.js in a production workflow.',
     ],
   },
 ]

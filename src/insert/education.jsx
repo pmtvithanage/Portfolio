@@ -1,12 +1,11 @@
 export const EDUCATION = [
   {
     institution: 'University of Colombo School of Computing (UCSC)',
-    degree:
-      '[[Your exact degree title, e.g. BSc (Hons) in Computer Science]]',
-    duration: '[[Start – End year]]',
+    degree: 'BSc in Computer Science',
+    duration: '2024 – 2027',
     details: [
-      '[[Relevant coursework, GPA, or honors — fill in or remove this line.]]',
+      'GPA: 3.33 / 4.0',
+      'Relevant coursework: Database Programming, Computer Networks, Data Structures and Algorithms, Applied Machine Learning, Software Quality Assurance, Digital Forensics, Computer Security, Linux.',
     ],
   },
-  
 ]

@@ -1,15 +1,14 @@
 export const TIMELINE = [
   {
-    year: '[[Year]]',
-    milestone: '[[Milestone, e.g. Started BSc at UCSC]]',
+    year: '2024',
+    milestone: 'Started BSc in Computer Science at UCSC',
   },
   {
-    year: '[[Year]]',
-    milestone:
-      '[[Milestone, e.g. Started Internship at Codeplus Technologies]]',
+    year: '2026',
+    milestone: 'Started Software Engineering Internship at Codeplus Technologies',
   },
   {
-    year: '[[Year]]',
-    milestone: '[[Milestone, e.g. Graduated from UCSC]]',
+    year: '2026',
+    milestone: 'Started learning Machine Learning and AI concepts through online courses and personal projects',
   },
 ]
