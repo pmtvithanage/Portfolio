@@ -1,3 +1,4 @@
+# deploy.yml
 name: Deploy React App to GitHub Pages
 
 on:
@@ -33,7 +34,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './build' # Use './dist' if you are using Vite
+          path: './dist' 
 
       - name: Deploy to GitHub Pages
         id: deployment
