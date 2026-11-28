@@ -6,6 +6,7 @@ const LINKS = [
   { id: 'projects', label: 'Projects' },
   { id: 'experience', label: 'Experience' },
   { id: 'education', label: 'Education' },
+  { id: 'licenses-certifications', label: 'Licenses & Certifications' },
   { id: 'timeline', label: 'Timeline' },
   { id: 'contact', label: 'Contact' },
 ]
