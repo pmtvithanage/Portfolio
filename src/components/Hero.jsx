@@ -1,4 +1,5 @@
 import profileImg from '../assets/profile2.png'
+import resumePdf from '../assets/CV_Pasan_Mihiranga.pdf'
 import { Section, SectionHeader } from './Section'
 import { ABOUT } from '../insert/about'
 import { HERO } from '../insert/hero'
@@ -23,8 +24,8 @@ export default function Hero() {
             </p>
             <div className="mt-10 flex flex-wrap items-center justify-center gap-4 lg:justify-start">
               <a
-                href={HERO.resumeLink}
-                download
+                href={resumePdf}
+                download="CV_Pasan_Mihiranga.pdf"
                 className="inline-flex items-center justify-center rounded-md bg-white px-6 py-3 text-sm font-semibold text-neutral-950 transition-colors duration-150 hover:bg-neutral-200"
               >
                 Download Resume

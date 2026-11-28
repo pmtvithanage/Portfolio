@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import emailjs from '@emailjs/browser'
+import resumePdf from '../assets/CV_Pasan_Mihiranga.pdf'
 import { GithubIcon, LinkedInIcon, MailIcon } from './icons'
 import { Section, SectionHeader } from './Section'
 import { CONTACT } from '../insert/contact'
@@ -161,8 +162,8 @@ export default function Contact() {
           </ul>
 
           <a
-            href={CONTACT.resumeLink}
-            download
+            href={resumePdf}
+            download="CV_Pasan_Mihiranga.pdf"
             className="mt-10 inline-flex items-center rounded-md bg-white px-6 py-3 text-sm font-semibold text-neutral-950 transition-colors duration-150 hover:bg-neutral-200"
           >
             Download Resume
